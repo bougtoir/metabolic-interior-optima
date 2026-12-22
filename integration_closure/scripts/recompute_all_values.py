@@ -6,6 +6,7 @@ integration_closure/data/gate_inputs/. Emits:
   - integration_closure/data/verified_manuscript_values.json
   - integration_closure/data/raw_result_traceability.csv
 """
+import csv
 import hashlib
 import json
 import os
