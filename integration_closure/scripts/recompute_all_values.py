@@ -60,7 +60,7 @@ def main():
                 if row.get("stored_path") and row.get("sha256"):
                     ledger_sha[row["stored_path"].strip()] = row["sha256"].strip()
     existing_models = {}
-    existing_json_path = os.path.join(OUT_DIR, "verified_manuscript_values.json")
+    existing_json_path = os.path.join(IC_DIR, "data", "verified_manuscript_values.json")
     if os.path.exists(existing_json_path):
         try:
             existing_models = json.load(open(existing_json_path)).get("models", {})
