@@ -1,0 +1,96 @@
+key,value,units,source_file,derivation
+model_sha256_human2,6ce49b620391f0ad76be24fdbdfc884fa376ff534dd3813c95abbe9d8c66fa5e,hex,models/human2/Human-GEM.xml,sha256(file)
+model_sha256_recon3d_loaded,6f96538177cc65248413c012876fc6e7608dda2647c2445c64f0b5ab727ad440,hex,models/recon3d/Recon3DModel_301.xml,sha256(file)
+model_sha256_recon3d_unused,77960c75048c52e3aca3e0050d053c1ddae5da95d0b1c1465ff9ae8147b13eb8,hex,models/recon3d/Recon3D_301.xml,sha256(file)
+coarse_human2_MAR04373_u_star,0.9,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04373 coarse grid u_star
+coarse_human2_MAR04373_J0,12.0,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04373 coarse grid J0
+coarse_human2_MAR04373_J_star,30.05,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04373 coarse grid J_star
+coarse_human2_MAR04373_J1,29.0,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04373 coarse grid J1
+coarse_human2_MAR04373_gain0_pct,60.066556,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04373 coarse grid gain0_pct
+coarse_human2_MAR04373_gain1_pct,3.494176,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04373 coarse grid gain1_pct
+coarse_human2_MAR04373_atp0,120.0,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04373 coarse grid atp0
+coarse_human2_MAR04373_atp_star,100.166667,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04373 coarse grid atp_star
+coarse_human2_MAR04373_atp_drop_pct,16.527778,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04373 coarse grid atp_drop_pct
+coarse_human2_MAR04373_glc_star,3.333333,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04373 coarse grid glc_star
+coarse_human2_MAR04368_u_star,0.75,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04368 coarse grid u_star
+coarse_human2_MAR04368_J0,12.0,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04368 coarse grid J0
+coarse_human2_MAR04368_J_star,21.0,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04368 coarse grid J_star
+coarse_human2_MAR04368_J1,20.0,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04368 coarse grid J1
+coarse_human2_MAR04368_gain0_pct,42.857143,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04368 coarse grid gain0_pct
+coarse_human2_MAR04368_gain1_pct,4.761905,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04368 coarse grid gain1_pct
+coarse_human2_MAR04368_atp0,120.0,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04368 coarse grid atp0
+coarse_human2_MAR04368_atp_star,105.0,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04368 coarse grid atp_star
+coarse_human2_MAR04368_atp_drop_pct,12.5,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04368 coarse grid atp_drop_pct
+coarse_human2_MAR04368_glc_star,5.0,,results/scans/full_human2_aerobic_pfba_fva_informed_stage3_grid.csv,MAR04368 coarse grid glc_star
+coarse_recon3d_ENO_u_star,0.75,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,ENO coarse grid u_star
+coarse_recon3d_ENO_J0,12.152284,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,ENO coarse grid J0
+coarse_recon3d_ENO_J_star,31.545758,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,ENO coarse grid J_star
+coarse_recon3d_ENO_J1,30.0,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,ENO coarse grid J1
+coarse_recon3d_ENO_gain0_pct,61.477279,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,ENO coarse grid gain0_pct
+coarse_recon3d_ENO_gain1_pct,4.900051,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,ENO coarse grid gain1_pct
+coarse_recon3d_ENO_atp0,121.522843,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,ENO coarse grid atp0
+coarse_recon3d_ENO_atp_star,106.753835,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,ENO coarse grid atp_star
+coarse_recon3d_ENO_atp_drop_pct,12.153277,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,ENO coarse grid atp_drop_pct
+coarse_recon3d_ENO_glc_star,3.384095,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,ENO coarse grid glc_star
+coarse_recon3d_PGM_u_star,0.75,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,PGM coarse grid u_star
+coarse_recon3d_PGM_J0,12.152284,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,PGM coarse grid J0
+coarse_recon3d_PGM_J_star,31.545758,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,PGM coarse grid J_star
+coarse_recon3d_PGM_J1,30.0,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,PGM coarse grid J1
+coarse_recon3d_PGM_gain0_pct,61.477279,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,PGM coarse grid gain0_pct
+coarse_recon3d_PGM_gain1_pct,4.900051,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,PGM coarse grid gain1_pct
+coarse_recon3d_PGM_atp0,121.522843,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,PGM coarse grid atp0
+coarse_recon3d_PGM_atp_star,106.753835,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,PGM coarse grid atp_star
+coarse_recon3d_PGM_atp_drop_pct,12.153277,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,PGM coarse grid atp_drop_pct
+coarse_recon3d_PGM_glc_star,3.384095,,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,PGM coarse grid glc_star
+coarse_eno_pgm_max_abs_diff_J,1.3287149158713873e-12,mol/mol,results/scans/full_recon3d_aerobic_pfba_fva_informed_stage3_grid.csv,max|J_ENO - J_PGM|
+fine05_human2_MAR04368_u_star,0.75,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,MAR04368 0.05-grid u_star
+fine05_human2_MAR04368_J_star,21.0,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,MAR04368 0.05-grid J_star
+fine05_human2_MAR04368_atp_drop_pct,12.5,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,MAR04368 0.05-grid atp_drop_pct
+fine05_human2_MAR04368_glc_star,5.0,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,MAR04368 0.05-grid glc_star
+fine05_human2_MAR04373_u_star,0.85,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,MAR04373 0.05-grid u_star
+fine05_human2_MAR04373_J_star,30.575,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,MAR04373 0.05-grid J_star
+fine05_human2_MAR04373_atp_drop_pct,15.069444,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,MAR04373 0.05-grid atp_drop_pct
+fine05_human2_MAR04373_glc_star,3.333333,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,MAR04373 0.05-grid glc_star
+fine05_recon3d_ENO_u_star,0.7,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,ENO 0.05-grid u_star
+fine05_recon3d_ENO_J_star,31.85491,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,ENO 0.05-grid J_star
+fine05_recon3d_ENO_atp_drop_pct,11.292371,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,ENO 0.05-grid atp_drop_pct
+fine05_recon3d_ENO_glc_star,3.384095,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,ENO 0.05-grid glc_star
+fine05_recon3d_PGM_u_star,0.7,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,PGM 0.05-grid u_star
+fine05_recon3d_PGM_J_star,31.85491,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,PGM 0.05-grid J_star
+fine05_recon3d_PGM_atp_drop_pct,11.292371,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,PGM 0.05-grid atp_drop_pct
+fine05_recon3d_PGM_glc_star,3.384095,,integration_closure/data/gate_inputs/gem_active_set_probe.csv,PGM 0.05-grid glc_star
+dir_human2_MAR04368_u_c,0.6,u,results/qc/operator_robustness_primary.csv,1 - fmin/fmax
+dir_human2_MAR04368_max_before_uc,18.0,mol/mol,results/qc/operator_robustness_primary.csv,max J for u < u_c
+dir_human2_MAR04373_u_c,0.6,u,results/qc/operator_robustness_primary.csv,1 - fmin/fmax
+dir_human2_MAR04373_max_before_uc,18.0,mol/mol,results/qc/operator_robustness_primary.csv,max J for u < u_c
+dir_recon3d_ENO_u_c,0.624941,u,results/qc/operator_robustness_primary.csv,1 - fmin/fmax
+dir_recon3d_ENO_max_before_uc,26.259941,mol/mol,results/qc/operator_robustness_primary.csv,max J for u < u_c
+dir_recon3d_PGM_u_c,0.624941,u,results/qc/operator_robustness_primary.csv,1 - fmin/fmax
+dir_recon3d_PGM_max_before_uc,26.259941,mol/mol,results/qc/operator_robustness_primary.csv,max J for u < u_c
+config_oxygen_limited_o2_cap,2.0,mmol/gDW/h,config/config.yaml,conditions.oxygen_limited.uptake_caps.o2
+config_glucose_limited_glc_cap,2.0,mmol/gDW/h,config/config.yaml,conditions.glucose_limited.uptake_caps.glucose
+face_pfba_guaranteed,4,count,integration_closure/data/gate_inputs/OPTIMAL_FACE_AUDIT.csv,pFBA face exact_guaranteed
+face_atp_guaranteed,1,count,integration_closure/data/gate_inputs/OPTIMAL_FACE_AUDIT.csv,ATP-optimal face exact_guaranteed
+face_atp_selection_dependent,3,count,integration_closure/data/gate_inputs/OPTIMAL_FACE_AUDIT.csv,ATP-optimal face POSSIBLE
+pilot_excluded_drawn,300,reactions,integration_closure/data/gate_inputs/CLASSIFICATION.csv,stratum != R
+pilot_valid,288,reactions,integration_closure/data/gate_inputs/CLASSIFICATION.csv,cls != UNRESOLVED
+pilot_unresolved,12,reactions,integration_closure/data/gate_inputs/CLASSIFICATION.csv,cls == UNRESOLVED
+pilot_positives,0,reactions,integration_closure/data/gate_inputs/CLASSIFICATION.csv,cls == INTERIOR_GAIN
+residual42_n_total,42,count,integration_closure/data/gate_inputs/RESIDUAL_CLASSIFICATION.csv,n_total
+residual42_n_human2,12,count,integration_closure/data/gate_inputs/RESIDUAL_CLASSIFICATION.csv,n_human2
+residual42_n_recon3d,30,count,integration_closure/data/gate_inputs/RESIDUAL_CLASSIFICATION.csv,n_recon3d
+residual42_n_coarse_points,882,count,integration_closure/data/gate_inputs/RESIDUAL_CLASSIFICATION.csv,n_coarse_points
+residual42_n_flat,40,count,integration_closure/data/gate_inputs/RESIDUAL_CLASSIFICATION.csv,n_flat
+residual42_n_plateau_tie,2,count,integration_closure/data/gate_inputs/RESIDUAL_CLASSIFICATION.csv,n_plateau_tie
+residual42_n_interior_gain,0,count,integration_closure/data/gate_inputs/RESIDUAL_CLASSIFICATION.csv,n_interior_gain
+residual42_n_unresolved,0,count,integration_closure/data/gate_inputs/RESIDUAL_CLASSIFICATION.csv,n_unresolved
+residual42_n_fine_completed,19,count,integration_closure/data/gate_inputs/RESIDUAL_CLASSIFICATION.csv,n_fine_completed
+residual42_n_fine_not_run,23,count,integration_closure/data/gate_inputs/RESIDUAL_CLASSIFICATION.csv,n_fine_not_run
+residual42_tie_AKGDm_drop_pct,0.12531,%,integration_closure/data/gate_inputs/RESIDUAL_CLASSIFICATION.csv,(J0-J1)/J0*100
+residual42_tie_CSm_drop_pct,0.12531,%,integration_closure/data/gate_inputs/RESIDUAL_CLASSIFICATION.csv,(J0-J1)/J0*100
+partition_total_eligible_reaction_model_records,20011,records,integration_closure/data/gate_inputs/STRUCTURAL_EXCLUSION_AUDIT.csv,total_eligible_reaction_model_records
+partition_original_stage3_retained,49,records,integration_closure/data/gate_inputs/STRUCTURAL_EXCLUSION_AUDIT.csv,original_stage3_retained
+partition_residual_priority,42,records,integration_closure/data/gate_inputs/STRUCTURAL_EXCLUSION_AUDIT.csv,residual_priority
+partition_total_priority_records,91,records,integration_closure/data/gate_inputs/STRUCTURAL_EXCLUSION_AUDIT.csv,total_priority_records
+partition_rigorous_conditional_exclusions,17276,records,integration_closure/data/gate_inputs/STRUCTURAL_EXCLUSION_AUDIT.csv,rigorous_conditional_exclusions
+partition_tolerance_dependent_exclusions,2644,records,integration_closure/data/gate_inputs/STRUCTURAL_EXCLUSION_AUDIT.csv,tolerance_dependent_exclusions

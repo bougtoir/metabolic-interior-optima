@@ -1,0 +1,537 @@
+{
+  "orth2010": {
+    "key": "orth2010",
+    "doi": "10.1038/nbt.1614",
+    "role": "FBA primer",
+    "first_author": "Orth",
+    "authors": [
+      "Orth, Jeffrey D",
+      "Thiele, Ines",
+      "Palsson, Bernhard \u00d8"
+    ],
+    "year": 2010,
+    "title": "What is flux balance analysis?",
+    "journal": "Nature Biotechnology",
+    "volume": "28",
+    "pages": "245-248",
+    "pmcid": "PMC3108565",
+    "access_status": "metadata_only"
+  },
+  "palsson2015": {
+    "key": "palsson2015",
+    "doi": "10.1017/CBO9781139854610",
+    "role": "Systems biology constraint-based textbook",
+    "first_author": "Palsson",
+    "authors": [
+      "Palsson, Bernhard \u00d8."
+    ],
+    "year": 2015,
+    "title": "Systems Biology",
+    "journal": "",
+    "volume": "",
+    "pages": "",
+    "pmcid": "",
+    "access_status": "metadata_only"
+  },
+  "robinson2020": {
+    "key": "robinson2020",
+    "doi": "10.1126/scisignal.aaz1482",
+    "role": "Human-GEM",
+    "first_author": "Robinson",
+    "authors": [
+      "Robinson, Jonathan L.",
+      "Kocaba\u015f, P\u0131nar",
+      "Wang, Hao",
+      "Cholley, Pierre-Etienne",
+      "Cook, Daniel",
+      "Nilsson, Avlant",
+      "Anton, Mihail",
+      "Ferreira, Raphael",
+      "Domenzain, Iv\u00e1n",
+      "Billa, Virinchi",
+      "Limeta, Angelo",
+      "Hedin, Alex",
+      "Gustafsson, Johan",
+      "Kerkhoven, Eduard J.",
+      "Svensson, L. Thomas",
+      "Palsson, Bernhard O.",
+      "Mardinoglu, Adil",
+      "Hansson, Lena",
+      "Uhl\u00e9n, Mathias",
+      "Nielsen, Jens"
+    ],
+    "year": 2020,
+    "title": "An atlas of human metabolism",
+    "journal": "Science Signaling",
+    "volume": "13",
+    "pages": "eaaz1482",
+    "pmcid": "PMC7331181",
+    "access_status": "abstract"
+  },
+  "brunk2018": {
+    "key": "brunk2018",
+    "doi": "10.1038/nbt.4072",
+    "role": "Recon3D",
+    "first_author": "Brunk",
+    "authors": [
+      "Brunk, Elizabeth",
+      "Sahoo, Swagatika",
+      "Zielinski, Daniel C",
+      "Altunkaya, Ali",
+      "Dr\u00e4ger, Andreas",
+      "Mih, Nathan",
+      "Gatto, Francesco",
+      "Nilsson, Avlant",
+      "Preciat Gonzalez, German Andres",
+      "Aurich, Maike Kathrin",
+      "Prli\u0107, Andreas",
+      "Sastry, Anand",
+      "Danielsdottir, Anna D",
+      "Heinken, Almut",
+      "Noronha, Alberto",
+      "Rose, Peter W",
+      "Burley, Stephen K",
+      "Fleming, Ronan M T",
+      "Nielsen, Jens",
+      "Thiele, Ines",
+      "Palsson, Bernhard O"
+    ],
+    "year": 2018,
+    "title": "Recon3D enables a three-dimensional view of gene variation in human metabolism",
+    "journal": "Nature Biotechnology",
+    "volume": "36",
+    "pages": "272-281",
+    "pmcid": "PMC5840010",
+    "access_status": "abstract"
+  },
+  "mahadevan2003": {
+    "key": "mahadevan2003",
+    "doi": "10.1016/j.ymben.2003.09.002",
+    "role": "FVA & alternate optima",
+    "first_author": "Mahadevan",
+    "authors": [
+      "Mahadevan, R.",
+      "Schilling, C.H."
+    ],
+    "year": 2003,
+    "title": "The effects of alternate optimal solutions in constraint-based genome-scale metabolic models",
+    "journal": "Metabolic Engineering",
+    "volume": "5",
+    "pages": "264-276",
+    "pmcid": "",
+    "access_status": "abstract"
+  },
+  "lewis2010": {
+    "key": "lewis2010",
+    "doi": "10.1038/msb.2010.47",
+    "role": "pFBA",
+    "first_author": "Lewis",
+    "authors": [
+      "Lewis, Nathan E",
+      "Hixson, Kim K",
+      "Conrad, Tom M",
+      "Lerman, Joshua A",
+      "Charusanti, Pep",
+      "Polpitiya, Ashoka D",
+      "Adkins, Joshua N",
+      "Schramm, Gunnar",
+      "Purvine, Samuel O",
+      "Lopez\u2010Ferrer, Daniel",
+      "Weitz, Karl K",
+      "Eils, Roland",
+      "K\u00f6nig, Rainer",
+      "Smith, Richard D",
+      "Palsson, Bernhard \u00d8"
+    ],
+    "year": 2010,
+    "title": "Omic data from evolved E. coli are consistent with computed optimal growth from genome\u2010scale models",
+    "journal": "Molecular Systems Biology",
+    "volume": "6",
+    "pages": "MSB201047",
+    "pmcid": "PMC2925526",
+    "access_status": "abstract"
+  },
+  "segre2002": {
+    "key": "segre2002",
+    "doi": "10.1073/pnas.232349399",
+    "role": "MOMA",
+    "first_author": "Segr\u00e8",
+    "authors": [
+      "Segr\u00e8, Daniel",
+      "Vitkup, Dennis",
+      "Church, George M."
+    ],
+    "year": 2002,
+    "title": "Analysis of optimality in natural and perturbed metabolic networks",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume": "99",
+    "pages": "15112-15117",
+    "pmcid": "PMC137552",
+    "access_status": "abstract"
+  },
+  "edwards2002": {
+    "key": "edwards2002",
+    "doi": "10.1002/bit.10047",
+    "role": "Phenotype phase plane (PhPP)",
+    "first_author": "Edwards",
+    "authors": [
+      "Edwards, Jeremy S.",
+      "Ramakrishna, Ramprasad",
+      "Palsson, Bernhard O."
+    ],
+    "year": 2001,
+    "title": "Characterizing the metabolic phenotype: A phenotype phase plane analysis",
+    "journal": "Biotechnology and Bioengineering",
+    "volume": "77",
+    "pages": "27-36",
+    "pmcid": "",
+    "access_status": "abstract"
+  },
+  "edwards2000": {
+    "key": "edwards2000",
+    "doi": "10.1021/bp0000712",
+    "role": "Robustness analysis / graded flux restriction",
+    "first_author": "Edwards",
+    "authors": [
+      "Edwards, J.S.",
+      "Palsson, B.O."
+    ],
+    "year": 2000,
+    "title": "Robustness Analysis of the Escherichia coli Metabolic Network",
+    "journal": "Biotechnology Progress",
+    "volume": "16",
+    "pages": "927-939",
+    "pmcid": "",
+    "access_status": "abstract"
+  },
+  "klamt2018": {
+    "key": "klamt2018",
+    "doi": "10.1016/j.ymben.2018.02.001",
+    "role": "Linear-fractional yield vs rate optimization in metabolic networks",
+    "first_author": "Klamt",
+    "authors": [
+      "Klamt, Steffen",
+      "M\u00fcller, Stefan",
+      "Regensburger, Georg",
+      "Zanghellini, J\u00fcrgen"
+    ],
+    "year": 2018,
+    "title": "A mathematical framework for yield (vs. rate) optimization in constraint-based modeling and applications in metabolic engineering",
+    "journal": "Metabolic Engineering",
+    "volume": "47",
+    "pages": "153-169",
+    "pmcid": "PMC5992331",
+    "access_status": "abstract"
+  },
+  "charnes1962": {
+    "key": "charnes1962",
+    "doi": "10.1002/nav.3800090303",
+    "role": "Charnes-Cooper linear-fractional programming",
+    "first_author": "Charnes",
+    "authors": [
+      "Charnes, A.",
+      "Cooper, W. W."
+    ],
+    "year": 1962,
+    "title": "Programming with linear fractional functionals",
+    "journal": "Naval Research Logistics Quarterly",
+    "volume": "9",
+    "pages": "181-186",
+    "pmcid": "",
+    "access_status": "metadata_only"
+  },
+  "gal1972": {
+    "key": "gal1972",
+    "doi": "10.1287/mnsc.18.7.406",
+    "role": "Multiparametric linear programming",
+    "first_author": "Gal",
+    "authors": [
+      "Gal, Tomas",
+      "Nedoma, Josef"
+    ],
+    "year": 1972,
+    "title": "Multiparametric Linear Programming",
+    "journal": "Management Science",
+    "volume": "18",
+    "pages": "406-422",
+    "pmcid": "",
+    "access_status": "metadata_only"
+  },
+  "burgard2004": {
+    "key": "burgard2004",
+    "doi": "10.1101/gr.1926504",
+    "role": "Flux coupling framework",
+    "first_author": "Burgard",
+    "authors": [
+      "Burgard, Anthony P.",
+      "Nikolaev, Evgeni V.",
+      "Schilling, Christophe H.",
+      "Maranas, Costas D."
+    ],
+    "year": 2004,
+    "title": "Flux Coupling Analysis of Genome-Scale Metabolic Network Reconstructions",
+    "journal": "Genome Research",
+    "volume": "14",
+    "pages": "301-312",
+    "pmcid": "PMC327106",
+    "access_status": "abstract"
+  },
+  "kacser1973": {
+    "key": "kacser1973",
+    "doi": "10.1042/bst0230341",
+    "role": "Metabolic control analysis (1995 reprint)",
+    "first_author": "Kacser",
+    "authors": [
+      "Kacser, H.",
+      "Burns, J. A.",
+      "Kacser, H.",
+      "Fell, D. A."
+    ],
+    "year": 1995,
+    "title": "The control of flux",
+    "journal": "Biochemical Society Transactions",
+    "volume": "23",
+    "pages": "341-366",
+    "pmcid": "",
+    "access_status": "metadata_only"
+  },
+  "heinrich1974": {
+    "key": "heinrich1974",
+    "doi": "10.1111/j.1432-1033.1974.tb03318.x",
+    "role": "Metabolic control theory",
+    "first_author": "Heinrich",
+    "authors": [
+      "Heinrich, Reinhart",
+      "Rapoport, Tom A."
+    ],
+    "year": 1974,
+    "title": "A Linear Steady-State Treatment of Enzymatic Chains. General Properties, Control and Effector Strength",
+    "journal": "European Journal of Biochemistry",
+    "volume": "42",
+    "pages": "89-95",
+    "pmcid": "",
+    "access_status": "metadata_only"
+  },
+  "pfeiffer2001": {
+    "key": "pfeiffer2001",
+    "doi": "10.1126/science.1058079",
+    "role": "Rate-yield trade-off in ATP production",
+    "first_author": "Pfeiffer",
+    "authors": [
+      "Pfeiffer, Thomas",
+      "Schuster, Stefan",
+      "Bonhoeffer, Sebastian"
+    ],
+    "year": 2001,
+    "title": "Cooperation and Competition in the Evolution of ATP-Producing Pathways",
+    "journal": "Science",
+    "volume": "292",
+    "pages": "504-507",
+    "pmcid": "",
+    "access_status": "abstract"
+  },
+  "schuster2008": {
+    "key": "schuster2008",
+    "doi": "10.1016/j.jtbi.2007.12.008",
+    "role": "Molar yield maximization in metabolic networks",
+    "first_author": "Schuster",
+    "authors": [
+      "Schuster, Stefan",
+      "Pfeiffer, Thomas",
+      "Fell, David A."
+    ],
+    "year": 2008,
+    "title": "Is maximization of molar yield in metabolic networks favoured by evolution?",
+    "journal": "Journal of Theoretical Biology",
+    "volume": "252",
+    "pages": "497-504",
+    "pmcid": "",
+    "access_status": "abstract"
+  },
+  "wortel2018": {
+    "key": "wortel2018",
+    "doi": "10.1371/journal.pcbi.1006010",
+    "role": "Metabolic enzyme cost & rate-yield trade-offs",
+    "first_author": "Wortel",
+    "authors": [
+      "Wortel, Meike T.",
+      "Noor, Elad",
+      "Ferris, Michael",
+      "Bruggeman, Frank J.",
+      "Liebermeister, Wolfram"
+    ],
+    "year": 2018,
+    "title": "Metabolic enzyme cost explains variable trade-offs between microbial growth rate and yield",
+    "journal": "PLOS Computational Biology",
+    "volume": "14",
+    "pages": "e1006010",
+    "pmcid": "PMC5847312",
+    "access_status": "full_text_oa_xml"
+  },
+  "burgard2003": {
+    "key": "burgard2003",
+    "doi": "10.1002/bit.10803",
+    "role": "OptKnock",
+    "first_author": "Burgard",
+    "authors": [
+      "Burgard, Anthony P.",
+      "Pharkya, Priti",
+      "Maranas, Costas D."
+    ],
+    "year": 2003,
+    "title": "Optknock: A bilevel programming framework for identifying gene knockout strategies for microbial strain optimization",
+    "journal": "Biotechnology and Bioengineering",
+    "volume": "84",
+    "pages": "647-657",
+    "pmcid": "",
+    "access_status": "abstract"
+  },
+  "ranganathan2010": {
+    "key": "ranganathan2010",
+    "doi": "10.1371/journal.pcbi.1000744",
+    "role": "OptForce",
+    "first_author": "Ranganathan",
+    "authors": [
+      "Ranganathan, Sridhar",
+      "Suthers, Patrick F.",
+      "Maranas, Costas D."
+    ],
+    "year": 2010,
+    "title": "OptForce: An Optimization Procedure for Identifying All Genetic Manipulations Leading to Targeted Overproductions",
+    "journal": "PLoS Computational Biology",
+    "volume": "6",
+    "pages": "e1000744",
+    "pmcid": "PMC2855329",
+    "access_status": "full_text_oa_xml"
+  },
+  "choi2010": {
+    "key": "choi2010",
+    "doi": "10.1128/AEM.00115-10",
+    "role": "FSEOF graded flux scanning",
+    "first_author": "Choi",
+    "authors": [
+      "Choi, Hyung Seok",
+      "Lee, Sang Yup",
+      "Kim, Tae Yong",
+      "Woo, Han Min"
+    ],
+    "year": 2010,
+    "title": "<i>In Silico</i>\n                    Identification of Gene Amplification Targets for Improvement of Lycopene Production",
+    "journal": "Applied and Environmental Microbiology",
+    "volume": "76",
+    "pages": "3097-3105",
+    "pmcid": "PMC2869140",
+    "access_status": "abstract"
+  },
+  "park2012": {
+    "key": "park2012",
+    "doi": "10.1186/1752-0509-6-106",
+    "role": "FVSEOF flux variability scanning",
+    "first_author": "Park",
+    "authors": [
+      "Park, Jong Myoung",
+      "Park, Hye Min",
+      "Kim, Won Jun",
+      "Kim, Hyun Uk",
+      "Kim, Tae Yong",
+      "Lee, Sang Yup"
+    ],
+    "year": 2012,
+    "title": "Flux variability scanning based on enforced objective flux for identifying gene amplification targets",
+    "journal": "BMC Systems Biology",
+    "volume": "6",
+    "pages": "106",
+    "pmcid": "PMC3443430",
+    "access_status": "abstract"
+  },
+  "facchetti2012": {
+    "key": "facchetti2012",
+    "doi": "10.1186/1752-0509-6-115",
+    "role": "Bilevel FBA drug/reaction inhibition",
+    "first_author": "Facchetti",
+    "authors": [
+      "Facchetti, Giuseppe",
+      "Zampieri, Mattia",
+      "Altafini, Claudio"
+    ],
+    "year": 2012,
+    "title": "Predicting and characterizing selective multiple drug treatments for metabolicdiseases and cancer",
+    "journal": "BMC Systems Biology",
+    "volume": "6",
+    "pages": "115",
+    "pmcid": "PMC3744170",
+    "access_status": "abstract"
+  },
+  "motter2008": {
+    "key": "motter2008",
+    "doi": "10.1038/msb.2008.1",
+    "role": "Synthetic rescue / compensatory rerouting",
+    "first_author": "Motter",
+    "authors": [
+      "Motter, Adilson E",
+      "Gulbahce, Natali",
+      "Almaas, Eivind",
+      "Barab\u00e1si, Albert\u2010L\u00e1szl\u00f3"
+    ],
+    "year": 2008,
+    "title": "Predicting synthetic rescues in metabolic networks",
+    "journal": "Molecular Systems Biology",
+    "volume": "4",
+    "pages": "MSB20081",
+    "pmcid": "PMC2267730",
+    "access_status": "abstract"
+  },
+  "cornelius2011": {
+    "key": "cornelius2011",
+    "doi": "10.1073/pnas.1009772108",
+    "role": "Latent pathways and network perturbation",
+    "first_author": "Cornelius",
+    "authors": [
+      "Cornelius, Sean P.",
+      "Lee, Joo Sang",
+      "Motter, Adilson E."
+    ],
+    "year": 2011,
+    "title": "Dispensability of\n                    <i>Escherichia coli</i>\n                    \u2019s latent pathways",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume": "108",
+    "pages": "3124-3129",
+    "pmcid": "PMC3044393",
+    "access_status": "abstract"
+  },
+  "ebrahim2013": {
+    "key": "ebrahim2013",
+    "doi": "10.1186/1752-0509-7-74",
+    "role": "COBRApy software",
+    "first_author": "Ebrahim",
+    "authors": [
+      "Ebrahim, Ali",
+      "Lerman, Joshua A",
+      "Palsson, Bernhard O",
+      "Hyduke, Daniel R"
+    ],
+    "year": 2013,
+    "title": "COBRApy: COnstraints-Based Reconstruction and Analysis for Python",
+    "journal": "BMC Systems Biology",
+    "volume": "7",
+    "pages": "74",
+    "pmcid": "PMC3751080",
+    "access_status": "abstract"
+  },
+  "braess1968": {
+    "key": "braess1968",
+    "doi": "10.1007/BF01918335",
+    "role": "Braess paradox",
+    "first_author": "Braess",
+    "authors": [
+      "Braess, D."
+    ],
+    "year": 1968,
+    "title": "\u00dcber ein Paradoxon aus der Verkehrsplanung",
+    "journal": "Unternehmensforschung Operations Research - Recherche Op\u00e9rationnelle",
+    "volume": "12",
+    "pages": "258-268",
+    "pmcid": "",
+    "access_status": "metadata_only"
+  }
+}
